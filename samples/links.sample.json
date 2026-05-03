@@ -1,0 +1,27 @@
+{
+  "schema": "windows-link-manager.links.v1",
+  "exportedAt": "2026-05-02T00:00:00.0000000Z",
+  "sourceRoot": "D:\\",
+  "tool": {
+    "name": "Windows Link Manager",
+    "version": "0.1.0"
+  },
+  "links": [
+    {
+      "entryPath": "D:\\projects\\old-workspace",
+      "targetPath": "E:\\projects\\workspace",
+      "resolvedTargetPath": "E:\\projects\\workspace",
+      "type": "Junction/MountPoint",
+      "tag": "0xA0000003",
+      "tagName": "MountPoint",
+      "status": "OK",
+      "isDirectory": true,
+      "isRelative": false,
+      "substituteName": "\\??\\E:\\projects\\workspace",
+      "printName": "E:\\projects\\workspace",
+      "attributes": "Directory, ReparsePoint",
+      "note": ""
+    }
+  ]
+}
+

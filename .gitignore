@@ -1,0 +1,12 @@
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+bin/
+obj/
+out/
+exports/
+tmp/
+test-fixtures/
+
